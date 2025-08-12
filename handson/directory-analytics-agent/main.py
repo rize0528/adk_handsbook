@@ -100,7 +100,7 @@ class ConfigManager:
             },
             'llm': {
                 'provider': 'ollama',
-                'model': 'qwen2.5:20b',
+                'model': 'gpt-oss:20b',
                 'base_url': 'http://localhost:11434',
                 'temperature': 0.7,
                 'max_tokens': 4000

@@ -43,8 +43,8 @@ setup-ollama:
 	@echo "🤖 設置 Ollama..."
 	@echo "檢查 Ollama 是否已安裝..."
 	@which ollama || (echo "❌ Ollama 未安裝，請先安裝 Ollama: https://ollama.ai/" && exit 1)
-	@echo "下載 qwen2.5:20b 模型..."
-	ollama pull qwen2.5:20b
+	@echo "下載 gpt-oss:20b 模型..."
+	ollama pull gpt-oss:20b
 	@echo "✅ Ollama 設置完成"
 
 # 設置環境變量

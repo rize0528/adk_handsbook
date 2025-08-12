@@ -58,7 +58,7 @@ pip install -r requirements.txt
 curl -fsSL https://ollama.ai/install.sh | sh
 
 # 下載並運行模型
-ollama pull qwen2.5:20b
+ollama pull gpt-oss:20b
 ollama serve
 ```
 
@@ -126,7 +126,7 @@ python main.py interactive
 # LLM 配置
 llm:
   provider: "ollama"
-  model: "qwen2.5:20b"
+  model: "gpt-oss:20b"
   base_url: "http://localhost:11434"
   temperature: 0.7
   max_tokens: 4000
@@ -156,7 +156,7 @@ visualization:
 ```bash
 # Ollama 配置
 OLLAMA_BASE_URL=http://localhost:11434
-OLLAMA_MODEL=qwen2.5:20b
+OLLAMA_MODEL=gpt-oss:20b
 
 # 性能配置
 MAX_CONCURRENT_OPERATIONS=4

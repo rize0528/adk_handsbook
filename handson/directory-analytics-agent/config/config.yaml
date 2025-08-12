@@ -10,7 +10,7 @@ agent:
 llm:
   # 使用本地 Ollama 服務
   provider: "ollama"
-  model: "qwen2.5:20b"  # 可以替換為其他本地模型
+  model: "gpt-oss:20b"  # 可以替換為其他本地模型
   base_url: "http://localhost:11434"
   
   # 生成參數

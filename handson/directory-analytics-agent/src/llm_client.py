@@ -18,7 +18,7 @@ class LiteLLMClient:
     
     def __init__(self, config: Dict[str, Any]):
         self.config = config
-        self.model = config.get("model", "ollama/qwen2.5:20b")
+        self.model = config.get("model", "ollama/gpt-oss:20b")
         self.base_url = config.get("base_url", "http://localhost:11434")
         self.temperature = config.get("temperature", 0.7)
         self.max_tokens = config.get("max_tokens", 4000)
@@ -242,7 +242,7 @@ class LiteLLMClient:
 async def test_llm_client():
     """測試 LLM 客戶端"""
     config = {
-        "model": "ollama/qwen2.5:20b",
+        "model": "ollama/gpt-oss:20b",
         "base_url": "http://localhost:11434",
         "temperature": 0.7,
         "max_tokens": 1000

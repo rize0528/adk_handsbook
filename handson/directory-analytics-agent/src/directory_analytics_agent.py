@@ -309,7 +309,7 @@ class DirectoryAnalyticsConfig(AgentConfig):
         
         # LLM 配置
         self.llm_config = {
-            "model": "ollama/qwen2.5:20b",  # 使用本地 Ollama
+            "model": "ollama/gpt-oss:20b",  # 使用本地 Ollama
             "base_url": "http://localhost:11434",
             "temperature": 0.7,
             "max_tokens": 4000

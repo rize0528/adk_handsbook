@@ -163,12 +163,12 @@ async def check_ollama_connection():
                     models = data.get('models', [])
                     print(f"✅ Ollama 服務正常，已安裝 {len(models)} 個模型")
                     
-                    # 檢查是否有 qwen2.5:20b 模型
+                    # 檢查是否有 gpt-oss:20b 模型
                     model_names = [model.get('name', '') for model in models]
-                    if any('qwen2.5' in name and '20b' in name for name in model_names):
-                        print(f"✅ 找到 qwen2.5:20b 模型")
+                    if any('gpt-oss' in name and '20b' in name for name in model_names):
+                        print(f"✅ 找到 gpt-oss:20b 模型")
                     else:
-                        print(f"⚠️  未找到 qwen2.5:20b 模型，可用模型: {model_names}")
+                        print(f"⚠️  未找到 gpt-oss:20b 模型，可用模型: {model_names}")
                     
                     return True
                 else:
@@ -240,7 +240,7 @@ async def test_basic_functionality():
         
         # 測試 LLM 客戶端創建
         llm_config = {
-            "model": "ollama/qwen2.5:20b",
+            "model": "ollama/gpt-oss:20b",
             "base_url": "http://localhost:11434",
             "temperature": 0.7
         }
